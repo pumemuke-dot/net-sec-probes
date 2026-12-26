@@ -26,25 +26,25 @@ Compile the C probes
 
 bash
 make
-Използвайте кода внимателно.
+
 
 Run the L2/L3 SYN Scan & Flood Guard
 
 bash
 sudo ./syn_scan_guard eth0
-Използвайте кода внимателно.
+
 
 Run the Passive TCP SYN Fingerprinter
 
 bash
 sudo ./syn_fingerprint eth0
-Използвайте кода внимателно.
+
 
 Run the Webhook Race-Condition Fuzzer (Authorized Targets Only)
 
 bash
 python3 webhook_race_fuzzer.py --help
-Използвайте кода внимателно.
+
 
 Disclaimer
 
